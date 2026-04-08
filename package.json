@@ -1,0 +1,31 @@
+{
+  "name": "mhuzaifa-pure-black-theme",
+  "displayName": "MHuzaifa Pure Black Theme",
+  "description": "A complete black VS Code theme with no borders for a clean minimal UI.",
+  "icon": "icon.png",
+  "version": "1.0.0",
+  "publisher": "MHuzaifa",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "galleryBanner": {
+    "color": "#000000",
+    "theme": "dark"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "label": "Pure Black",
+        "uiTheme": "vs-dark",
+        "path": "./themes/pure-black-color-theme.json"
+      }
+    ]
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MHuzaifa/pure-black-theme"
+  }
+}
